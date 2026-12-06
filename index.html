@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NeonPaths – Path, Connect, and Illuminate!</title>
-  <meta name="description" content="NeonPaths is the ultimate vibrant and relaxing puzzle game. Connect the neon nodes, cover every tile, and master mind-bending logic puzzles across 6 unique game modes." />
+  <meta name="description" content="NeonPaths is the ultimate vibrant and relaxing puzzle game for iOS and Android. Connect the neon nodes, cover every tile, and master mind-bending logic puzzles across 7 unique game modes." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
@@ -69,6 +69,18 @@
     .btn-p:hover { transform:translateY(-3px); box-shadow:0 0 50px rgba(0,240,255,.65),0 0 100px rgba(0,240,255,.2); }
     .btn-o { display:inline-block; font-family:'Orbitron',monospace; font-size:.8rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; text-decoration:none; color:var(--cyan); border:1px solid rgba(0,240,255,.38); padding:.85em 2.2em; border-radius:9px; transition:border-color .2s,background .2s; }
     .btn-o:hover { border-color:var(--cyan); background:rgba(0,240,255,.07); }
+    .store-btns { display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1.25rem; animation:fadeUp .9s .5s ease both; }
+    .store-btn { display:inline-flex; align-items:center; gap:.75rem; padding:.72em 1.45em; border-radius:11px; text-decoration:none; color:var(--txt); background:rgba(16,28,48,.92); border:1px solid rgba(0,240,255,.32); transition:transform .2s,border-color .2s,box-shadow .2s,background .2s; min-width:195px; }
+    .store-btn:hover { transform:translateY(-3px); border-color:var(--cyan); background:rgba(0,240,255,.09); box-shadow:0 0 28px rgba(0,240,255,.25); }
+    .store-btn.ios:hover { border-color:#fff; background:rgba(255,255,255,.09); box-shadow:0 0 28px rgba(255,255,255,.2); }
+    .store-btn svg { width:24px; height:24px; flex-shrink:0; fill:currentColor; }
+    .store-btn-txt { display:flex; flex-direction:column; text-align:left; line-height:1.15; }
+    .store-btn-txt small { font-size:.63rem; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+    .store-btn-txt strong { font-family:'Orbitron',monospace; font-size:.82rem; font-weight:700; letter-spacing:.05em; color:var(--txt); }
+    .support-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.2rem; margin:1.75rem 0 2rem; }
+    .support-card { background:var(--bgc); border:1px solid var(--bdr); border-radius:14px; padding:1.5rem; }
+    .support-card h4 { font-family:'Orbitron',monospace; font-size:.82rem; letter-spacing:.08em; color:var(--cyan); margin-bottom:.6rem; }
+    .support-card p { font-size:.86rem; color:var(--dim); line-height:1.7; }
 
     .nd { position:absolute; border-radius:50%; pointer-events:none; animation:fnd 7s ease-in-out infinite alternate; }
     .nd::after { content:''; position:absolute; inset:-5px; border-radius:50%; background:inherit; filter:blur(10px); opacity:.45; }
@@ -221,10 +233,10 @@
       <li><a href="#modes">Modes</a></li>
       <li><a href="#features">Features</a></li>
       <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#support">Support</a></li>
       <li><a href="#privacy-policy">Privacy</a></li>
       <li><a href="#delete-data">Delete Data</a></li>
-      <li><a href="#disclaimer">Disclaimer</a></li>
-      <li><a href="https://play.google.com/store/apps/details?id=com.neonpaths.neon_paths" target="_blank" rel="noopener noreferrer" class="nav-download-btn">Download NeonPaths
+      <li><a href="#download" class="nav-download-btn">Download
         </a></li>
     </ul>
   </nav>
@@ -237,10 +249,26 @@
     <img class="hero-logo" src="https://i.imgur.com/w0Hdmv9.png" alt="NeonPaths Logo" />
     <span class="hero-badge">Neon · Paths · Puzzle · Logic</span>
     <p class="hero-tagline">Path, Connect, and Illuminate!</p>
-    <p class="hero-sub">Connect matching neon nodes, cover every tile, and master mind-bending logic puzzles — wrapped in a beautiful glowing aesthetic with 6 unique game modes and infinite replayability.</p>
-    <div class="hero-btns">
+    <p class="hero-sub">Connect matching neon nodes, cover every tile, and master mind-bending logic puzzles — wrapped in a beautiful glowing aesthetic with 7 unique game modes and infinite replayability on iOS and Android.</p>
+    <div class="hero-btns" id="download">
       <a href="#modes" class="btn-p">Explore Modes</a>
       <a href="#privacy-policy" class="btn-o">Privacy Policy</a>
+    </div>
+    <div class="store-btns">
+      <a href="https://apps.apple.com/app/idYOUR_APP_STORE_ID" target="_blank" rel="noopener noreferrer" class="store-btn ios" aria-label="Download NeonPaths on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-1.01 2.96 1.07.08 2.16-.54 2.83-1.34z"/></svg>
+        <span class="store-btn-txt">
+          <small>Download on the</small>
+          <strong>App Store</strong>
+        </span>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.neonpaths.neon_paths" target="_blank" rel="noopener noreferrer" class="store-btn" aria-label="Get NeonPaths on Google Play">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+        <span class="store-btn-txt">
+          <small>Get it on</small>
+          <strong>Google Play</strong>
+        </span>
+      </a>
     </div>
   </section>
 
@@ -267,16 +295,17 @@
   <section id="modes">
     <div class="inner">
       <p class="slabel">What's Inside</p>
-      <h2 class="stitle">6 Ways to Play</h2>
+      <h2 class="stitle">7 Ways to Play</h2>
       <p class="sdesc">From laid-back puzzle streams to white-knuckle speed runs — NeonPaths has a mode for every kind of player.</p>
 
       <div class="modes-grid">
-        <div class="mc" style="--ac:#00f0ff"><span class="mc-icon">🧩</span><p class="mc-name">Classic</p><p class="mc-desc">The pure puzzle experience. Connect the colors and fill every part of the grid. Start simple on small grids and work your way up to massive, brain-teasing boards.</p></div>
+        <div class="mc" style="--ac:#00f0ff"><span class="mc-icon">🧩</span><p class="mc-name">Classic</p><p class="mc-desc">The pure puzzle experience. Connect the colors and fill every part of the grid across 5 Classic Packs, Symmetry, Titan, and Dynamic boards.</p></div>
         <div class="mc" style="--ac:#39ff14"><span class="mc-icon">🧘</span><p class="mc-name">Zen</p><p class="mc-desc">An endless, relaxing puzzle stream set to a calming soundtrack. No pressure, no timers — just a continuous flow of logic puzzles to clear your mind.</p></div>
         <div class="mc" style="--ac:#ffe600"><span class="mc-icon">⚡</span><p class="mc-name">Challenge</p><p class="mc-desc">A true test of speed and accuracy! Play against the clock on complex boards. Perfect for competitive puzzlers who want to push their limits.</p></div>
         <div class="mc" style="--ac:#ff7700"><span class="mc-icon">🧱</span><p class="mc-name">Walls</p><p class="mc-desc">Navigate around dead zones. Wall blocks are placed on the grid, forcing you to think outside the box to route your neon colors around the obstacles.</p></div>
         <div class="mc" style="--ac:#ff2d78"><span class="mc-icon">🫣</span><p class="mc-name">Hide &amp; Seek</p><p class="mc-desc">All nodes are initially gray. Tap to reveal a pair, connect them from memory, and deduce the board one path at a time. A true test of memory!</p></div>
         <div class="mc" style="--ac:#4d9fff"><span class="mc-icon">📅</span><p class="mc-name">Daily Puzzle</p><p class="mc-desc">Join the global community! A brand-new puzzle is generated every day for everyone. Solve it, build your streak, and compete worldwide.</p></div>
+        <div class="mc" style="--ac:#d500f9"><span class="mc-icon">⏳</span><p class="mc-name">Survival Arcade</p><p class="mc-desc">Endless time attack! Clear boards before the countdown hits zero to earn bonus seconds and chase your highest survival streak.</p></div>
       </div>
     </div>
   </section>
@@ -289,7 +318,7 @@
         <div>
           <p class="slabel">Pick Your Style</p>
           <h2 class="stitle">A Mode for Every Player</h2>
-          <p class="sdesc" style="margin-bottom:0">Classic, Zen, Challenge, Walls, Hide &amp; Seek and Daily Puzzle — each with its own soundtrack and difficulty curve, from tiny 5×5 grids up to sprawling 14×14 labyrinths.</p>
+          <p class="sdesc" style="margin-bottom:0">Classic, Zen, Challenge, Walls, Hide &amp; Seek, Survival Arcade, and Daily Puzzle — each with its own soundtrack and difficulty curve, from tiny 5×5 grids up to sprawling 20×20 Titan labyrinths.</p>
         </div>
         <div class="sc-phone-wrap">
           <div class="sc-phone">
@@ -327,8 +356,8 @@
       <h2 class="stitle" id="features">Key Features</h2>
       <p class="sdesc">Everything you need for the perfect puzzle experience.</p>
       <div class="features-grid">
-        <div class="feat"><span class="feat-icon">🌐</span><div class="feat-text"><h4>10 Languages</h4><p>English, Español, Deutsch, Français, Italiano, Türkçe, Português, 日本語, 한국어, 简体中文.</p></div></div>
-        <div class="feat"><span class="feat-icon">📐</span><div class="feat-text"><h4>Vast Grid Sizes</h4><p>Endless replayability with grids from tiny 5×5 up to massive 14×14 labyrinths.</p></div></div>
+        <div class="feat"><span class="feat-icon">🌐</span><div class="feat-text"><h4>20 Languages</h4><p>English, Español, Deutsch, Français, Italiano, Türkçe, Português, 日本語, 한국어, 简体中文, Română, Norsk, Svenska, Suomi, Nederlands, Magyar, Čeština, Polski, Ελληνικά, Русский.</p></div></div>
+        <div class="feat"><span class="feat-icon">📐</span><div class="feat-text"><h4>Vast Grid Sizes</h4><p>Endless replayability with grids from tiny 5×5 up to massive 20×20 Titan labyrinths.</p></div></div>
         <div class="feat"><span class="feat-icon">💡</span><div class="feat-text"><h4>Tools &amp; Hints</h4><p>Stuck? Use the intelligent Hint button or Undo your last move to reroute your paths.</p></div></div>
         <div class="feat"><span class="feat-icon">🎵</span><div class="feat-text"><h4>Immersive Soundtracks</h4><p>Mode-specific music — from tranquil Zen melodies to pulse-pounding Challenge beats.</p></div></div>
         <div class="feat"><span class="feat-icon">📳</span><div class="feat-text"><h4>Haptic Feedback</h4><p>Satisfying vibrations every time you connect, complete, or make a move.</p></div></div>
@@ -365,31 +394,63 @@
 
   <div class="div"></div>
 
+  <!-- SUPPORT -->
+  <div class="policy-wrap" id="support">
+    <span class="ptag" style="color:var(--cyan);border-color:rgba(0,240,255,.32);">Help &amp; Contact</span>
+    <h2 class="policy-title">Support</h2>
+    <p style="color:var(--dim);font-size:.82rem;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--bdr);">Juvian Studio · NeonPaths · iOS &amp; Android</p>
+
+    <p style="font-size:.93rem;color:var(--dim);line-height:1.8;margin-bottom:1.5rem;">Need help with NeonPaths, want to report a bug, or have a suggestion for a new puzzle pack? We're here to help.</p>
+
+    <div class="support-grid">
+      <div class="support-card">
+        <h4>Game Progress &amp; Hints</h4>
+        <p>All levels, stars, and stats are saved locally on your device. If you're stuck on a grid, tap the Hint button or use Undo to rethink a path.</p>
+      </div>
+      <div class="support-card">
+        <h4>Sound, Haptics &amp; Language</h4>
+        <p>Open Settings from the home screen or pause menu to toggle music, sound effects, haptics, reminders, or switch between 20 supported languages.</p>
+      </div>
+      <div class="support-card">
+        <h4>Ads &amp; Privacy Controls</h4>
+        <p>You can update your ad consent or tracking preferences anytime from in-app Settings → Privacy Settings, or through your iOS/Android device settings.</p>
+      </div>
+    </div>
+
+    <div class="ps" style="margin-bottom:0;">
+      <h3>Contact Support</h3>
+      <p>Email us anytime and we'll get back to you within <strong>2–5 business days</strong>:</p>
+      <a href="mailto:juvianstudio@gmail.com?subject=NeonPaths%20Support" class="email-btn">juvianstudio@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="div"></div>
+
   <!-- PRIVACY POLICY -->
   <div class="policy-wrap" id="privacy-policy">
     <h2 class="policy-title">Privacy Policy</h2>
-    <p style="color:var(--cyan);font-size:.85rem;margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--bdr);">Version: 1.0.3 | Last Reviewed: March 11, 2026</p>
+    <p style="color:var(--cyan);font-size:.85rem;margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--bdr);">Version: 1.0.34 | Last Reviewed: December 6, 2026</p>
 
     <div class="pintro">
-      This Privacy Policy describes the data practices of the <strong>NeonPaths</strong> mobile application, developed by <strong>Juvian Studio</strong>. NeonPaths is a standalone puzzle game — we do not operate any servers, maintain any user database, or collect any personal information from our users. All game data is stored locally on your device. The only third-party service integrated into the App is <strong>Google AdMob</strong> for displaying ads, which operates independently under Google's own privacy policy.
+      This Privacy Policy describes the data practices of the <strong>NeonPaths</strong> mobile application, developed by <strong>Juvian Studio</strong> for <strong>iOS (App Store)</strong> and <strong>Android (Google Play)</strong>. NeonPaths is a standalone puzzle game — we do not operate any servers, maintain any user database, or collect any personal information from our users. All game data is stored locally on your device. The only third-party service integrated into the App is <strong>Google AdMob</strong> for displaying ads, which operates independently under Google's own privacy policy.
     </div>
 
     <div class="ps">
       <h3>Developer Information</h3>
       <p>Studio: <strong>Juvian Studio</strong> &nbsp;·&nbsp; Email: <a href="mailto:juvianstudio@gmail.com">juvianstudio@gmail.com</a></p>
-      <p>App Name: <strong>NeonPaths</strong> &nbsp;·&nbsp; Platform: <strong>Android (Google Play)</strong></p>
+      <p>App Name: <strong>NeonPaths</strong> &nbsp;·&nbsp; Platforms: <strong>iOS (App Store) &amp; Android (Google Play)</strong></p>
     </div>
 
     <div class="ps">
-      <h3>Data Safety Summary</h3>
-      <p style="margin-bottom:1rem;">In accordance with Google Play's Data Safety standards, here is a complete summary of all data handling in NeonPaths:</p>
+      <h3>Data Safety &amp; App Privacy Summary</h3>
+      <p style="margin-bottom:1rem;">In accordance with Apple App Store Privacy standards and Google Play's Data Safety requirements, here is a complete summary of all data handling in NeonPaths:</p>
       <table class="data-table">
         <thead>
           <tr><th>Data Type</th><th>Collected By</th><th>Purpose</th><th>Encryption</th></tr>
         </thead>
         <tbody>
-          <tr><td>Game Progress &amp; Settings</td><td>Stored locally on device only<br/><small style="color:var(--dim)">(shared_preferences)</small></td><td>Save game state</td><td>Device storage</td></tr>
-          <tr><td>Device / Advertising ID</td><td>Google AdMob</td><td>Ad serving &amp; personalization</td><td>HTTPS/TLS</td></tr>
+          <tr><td>Game Progress &amp; Settings</td><td>Stored locally on device only<br/><small style="color:var(--dim)">(UserDefaults on iOS / SharedPreferences on Android)</small></td><td>Save game state</td><td>Device storage</td></tr>
+          <tr><td>Device / Advertising ID (IDFA / AAID)</td><td>Google AdMob</td><td>Ad serving &amp; personalization (with ATT/UMP consent)</td><td>HTTPS/TLS</td></tr>
           <tr><td>Diagnostic Data</td><td>Google AdMob</td><td>Ad stability &amp; performance</td><td>HTTPS/TLS</td></tr>
           <tr><td>Ad Interactions (taps, views)</td><td>Google AdMob</td><td>Ad performance measurement</td><td>HTTPS/TLS</td></tr>
         </tbody>
@@ -410,31 +471,33 @@
 
     <div class="ps">
       <h3>How Game Data is Stored</h3>
-      <p>All game data — including level completions, star ratings, game settings, and daily puzzle streaks — is stored <strong>exclusively on your local device</strong> using the <code>shared_preferences</code> package. This data is never transmitted to any server, never shared with any third party, and is only accessible by the App on your device.</p>
+      <p>All game data — including level completions, star ratings, game settings, and daily puzzle streaks — is stored <strong>exclusively on your local device</strong> using local app storage (<code>UserDefaults</code> on iOS and <code>SharedPreferences</code> on Android). This data is never transmitted to any server, never shared with any third party, and is only accessible by the App on your device.</p>
       <p>Juvian Studio has <strong>no access</strong> to this data at any time.</p>
-      <p>You can delete this data at any time by going to <strong>Settings → Apps → NeonPaths → Storage → Clear Data</strong>, or by uninstalling the App.</p>
+      <p>You can delete this data at any time by uninstalling the App on <strong>iOS</strong> or <strong>Android</strong>, or on Android via <strong>Settings → Apps → NeonPaths → Storage → Clear Data</strong>.</p>
     </div>
 
     <div class="ps">
       <h3>Third-Party Services — Google AdMob</h3>
-      <p>NeonPaths displays ads served by <strong>Google AdMob</strong>. AdMob operates independently of the App and connects directly to Google's ad servers — Juvian Studio does not receive, process, or have access to any of this data. AdMob may collect the following automatically:</p>
+      <p>NeonPaths displays ads served by <strong>Google AdMob</strong>. AdMob operates independently of the App and connects directly to Google's ad servers — Juvian Studio does not receive, process, or have access to any of this data. AdMob may collect the following automatically (subject to your consent):</p>
       <ul>
-        <li><strong>Advertising ID:</strong> Your device's Advertising ID is used to serve and personalize ads.</li>
+        <li><strong>Advertising ID (IDFA on iOS / AAID on Android):</strong> Used to serve and personalize ads. On iOS, we request permission through Apple's <strong>App Tracking Transparency (ATT)</strong> prompt before accessing IDFA.</li>
         <li><strong>Diagnostic Information:</strong> Google AdMob may collect crash logs, app launch time, and performance data to ensure ad stability.</li>
         <li><strong>User Interactions:</strong> Information regarding how you interact with ads (taps, views) is collected by Google to measure ad performance.</li>
       </ul>
-      <p>For details on how Google handles this data, please review the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy ↗</a>.</p>
+      <p>For details on how Google handles this data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy ↗</a>.</p>
       <p>There are no other third-party SDKs, analytics tools, or tracking libraries in NeonPaths.</p>
     </div>
 
     <div class="ps">
-      <h3>Advertising &amp; Opt-Out</h3>
-      <p>You can control ad personalization at any time directly on your Android device:</p>
+      <h3>Advertising, ATT &amp; Opt-Out</h3>
+      <p>You can control ad personalization and tracking at any time directly on your device or inside the app:</p>
       <ul>
-        <li><strong>Opt out of personalized ads:</strong> <strong>Settings → Google → Ads → Opt out of Ads Personalization</strong></li>
-        <li><strong>Reset your Advertising ID:</strong> <strong>Settings → Google → Ads → Reset Advertising ID</strong></li>
+        <li><strong>In-App Privacy Settings:</strong> Open <strong>Settings → Privacy Settings</strong> in NeonPaths to update your GDPR/UMP consent or access device privacy controls.</li>
+        <li><strong>iOS (App Tracking Transparency):</strong> Go to <strong>Settings → Privacy &amp; Security → Tracking</strong> (or <strong>Settings → NeonPaths</strong>) to disable <strong>Allow Tracking</strong> at any time.</li>
+        <li><strong>Android — Opt out of personalized ads:</strong> <strong>Settings → Google → Ads → Opt out of Ads Personalization</strong> (or <strong>Delete Advertising ID</strong>).</li>
+        <li><strong>Android — Reset your Advertising ID:</strong> <strong>Settings → Google → Ads → Reset Advertising ID</strong>.</li>
       </ul>
-      <p>You may still see non-personalized (contextual) ads after opting out. There is currently no in-app purchase or option to remove ads.</p>
+      <p>You may still see non-personalized (contextual) ads after opting out or declining tracking. There is currently no in-app purchase or option to remove ads.</p>
     </div>
 
     <div class="ps">
@@ -444,10 +507,11 @@
 
     <div class="ps">
       <h3>Your Rights (GDPR / CCPA)</h3>
-      <p>Since Juvian Studio does not collect or hold any personal data, there is no personal data on our end to access, correct, or delete. For data handled by Google AdMob, your rights are exercised directly with Google:</p>
+      <p>Since Juvian Studio does not collect or hold any personal data, there is no personal data on our end to access, correct, or delete. For data handled by Google AdMob, your rights are exercised directly via your device or with Google:</p>
       <ul>
-        <li>Reset or opt out of your <strong>Advertising ID</strong> via Android device settings.</li>
-        <li>Manage your <strong>Google Account data</strong> at <a href="https://myaccount.google.com" target="_blank">myaccount.google.com ↗</a>.</li>
+        <li>Manage tracking and ad personalization via <strong>iOS Settings → Privacy &amp; Security → Tracking</strong> or <strong>Android Settings → Google → Ads</strong>.</li>
+        <li>Update your EEA/UK consent preferences via <strong>Settings → Privacy Settings</strong> inside NeonPaths.</li>
+        <li>Manage your <strong>Google Account data</strong> at <a href="https://myaccount.google.com" target="_blank" rel="noopener noreferrer">myaccount.google.com ↗</a>.</li>
         <li>Contact us at <a href="mailto:juvianstudio@gmail.com">juvianstudio@gmail.com</a> with any questions and we will direct you accordingly.</li>
       </ul>
     </div>
@@ -469,27 +533,29 @@
   <!-- DELETE DATA -->
   <div class="policy-wrap" id="delete-data">
     <h2 class="policy-title">Delete Your Data</h2>
-    <p style="color:var(--dim);font-size:.8rem;margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--bdr);">Juvian Studio · NeonPaths · Android</p>
+    <p style="color:var(--dim);font-size:.8rem;margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--bdr);">Juvian Studio · NeonPaths · iOS &amp; Android</p>
 
     <div class="del-box">
-      <h3>Request Account Data Removal</h3>
-      <p>Because NeonPaths does not store user data on private servers, 'deletion' refers to the removal of local device data and the dissociation of your Advertising ID from third-party services like AdMob.</p>
-      <p>To request a manual reset or instructions on how to dissociate your identifiers from third-party services, please email us from your registered account.</p>
-      <a href="mailto:juvianstudio@gmail.com" class="email-btn">juvianstudio@gmail.com</a>
+      <h3>Request Data Removal</h3>
+      <p>Because NeonPaths does not require an account or store user data on private servers, 'deletion' refers to the removal of local device data and the dissociation of your Advertising ID from third-party services like AdMob.</p>
+      <p>To request instructions or assistance with dissociating your identifiers from third-party services, please email us:</p>
+      <a href="mailto:juvianstudio@gmail.com?subject=NeonPaths%20Data%20Deletion" class="email-btn">juvianstudio@gmail.com</a>
     </div>
 
     <div class="ps">
       <h3>Local Data Deletion</h3>
-      <p>You can delete all local game progress and cached data instantly by navigating to your device's <strong>Settings → Apps → NeonPaths → Storage → Clear Data</strong>.</p>
-      <p>Uninstalling the App will also permanently remove all locally stored data from your device.</p>
+      <ul>
+        <li><strong>iOS (iPhone &amp; iPad):</strong> Delete the NeonPaths app from your Home Screen (or go to <strong>Settings → General → iPhone Storage → NeonPaths → Delete App</strong>) to permanently erase all locally stored game data.</li>
+        <li><strong>Android:</strong> Go to <strong>Settings → Apps → NeonPaths → Storage → Clear Data</strong>, or uninstall the App.</li>
+      </ul>
     </div>
 
     <div class="ps">
-      <h3>Advertising ID Reset</h3>
-      <p>To dissociate your device from AdMob ad targeting, you can reset your Advertising ID at any time:</p>
+      <h3>Advertising ID &amp; Tracking Reset</h3>
+      <p>To dissociate your device from AdMob ad targeting, you can disable tracking or reset your Advertising ID at any time:</p>
       <ul>
-        <li>Go to <strong>Settings → Google → Ads → Reset Advertising ID</strong> (Android).</li>
-        <li>You can also opt out of personalized ads entirely from the same menu by selecting <strong>Opt out of Ads Personalization</strong>.</li>
+        <li><strong>iOS:</strong> Go to <strong>Settings → Privacy &amp; Security → Tracking</strong> and disable <strong>Allow Tracking</strong> for NeonPaths.</li>
+        <li><strong>Android:</strong> Go to <strong>Settings → Google → Ads → Reset Advertising ID</strong> or <strong>Delete Advertising ID</strong>.</li>
       </ul>
       <p>Users may also request the deletion of any administrative records associated with their Advertising ID (held by our service providers) by contacting us at <a href="mailto:juvianstudio@gmail.com">juvianstudio@gmail.com</a>. We will forward the request to the relevant provider and confirm once actioned.</p>
     </div>
@@ -497,10 +563,9 @@
     <div class="ps">
       <h3>What Gets Removed</h3>
       <ul>
-        <li>All locally stored game progres        <li>All locally stored game progress, level completions, and star ratings.</li>
-        <li>Daily puzzle streak records on your device.</li>
-        <li>Your Advertising ID association with AdMob (via ID reset).</li>
-        <li>Any Google Play Games cloud save data (managed via your Google Account).</li>
+        <li>All locally stored game progress, level completions, and star ratings.</li>
+        <li>Daily puzzle streak records and Survival Arcade high scores on your device.</li>
+        <li>Your Advertising ID association with AdMob (via tracking opt-out / ID reset).</li>
       </ul>
     </div>
 
@@ -574,6 +639,7 @@
       <a href="#modes">Game Modes</a>
       <a href="#features">Features</a>
       <a href="#gallery">Gallery</a>
+      <a href="#support">Support</a>
       <a href="#privacy-policy">Privacy Policy</a>
       <a href="#delete-data">Delete Data</a>
       <a href="#disclaimer">Disclaimer</a>
@@ -582,4 +648,24 @@
     <span class="f-copy">© 2026 Juvian Studio. All rights reserved.</span>
   </footer>
 
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  <script>
+    function openLB(src) {
+      var lb = document.getElementById('lb');
+      var img = document.getElementById('lb-img');
+      if (!lb || !img) return;
+      img.src = src;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLB() {
+      var lb = document.getElementById('lb');
+      if (!lb) return;
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeLB();
+    });
+  </script>
+</body>
+</html>
