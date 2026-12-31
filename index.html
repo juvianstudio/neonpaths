@@ -49,10 +49,11 @@
     }
     .nav-logo img { height: 38px; width: auto; display: block; filter: drop-shadow(0 0 8px rgba(0,240,255,.3)); transition: filter .2s; }
     .nav-logo:hover img { filter: drop-shadow(0 0 14px rgba(0,240,255,.55)); }
-    .nav-links { display:flex; gap:2rem; list-style:none; }
+    .nav-links { display:flex; gap:1.6rem; list-style:none; align-items:center; }
     .nav-links a { color:var(--dim); text-decoration:none; font-size:.8rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; transition:color .2s; }
     .nav-links a:hover { color:var(--cyan); }
-    @media(max-width:560px){ .nav-links{gap:.8rem;} .nav-links a{font-size:.7rem;} }
+    @media(max-width:960px){ .nav-links{gap:1rem;} .nav-links a{font-size:.74rem;} }
+    @media(max-width:560px){ .nav-links{gap:.65rem;} .nav-links a{font-size:.66rem;} }
 
     /* HERO */
     .hero {
@@ -236,6 +237,7 @@
       <li><a href="#support">Support</a></li>
       <li><a href="#privacy-policy">Privacy</a></li>
       <li><a href="#delete-data">Delete Data</a></li>
+      <li><a href="#terms-of-service">Terms</a></li>
       <li><a href="#download" class="nav-download-btn">Download
         </a></li>
     </ul>
