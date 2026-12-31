@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service – NeonPaths | Juvian Studio</title>
+  <meta name="description" content="Official Terms of Service for the NeonPaths mobile puzzle game by Juvian Studio on Android (Google Play) and iOS (App Store)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --cyan:   #00f0ff;
+      --pink:   #ff2d78;
+      --green:  #39ff14;
+      --yellow: #ffe600;
+      --orange: #ff7700;
+      --blue:   #4d9fff;
+      --bg:     #070b12;
+      --bgc:    #101c30;
+      --txt:    #ddeeff;
+      --dim:    #6a90b8;
+      --bdr:    rgba(0,240,255,0.13);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Exo 2', sans-serif; background: var(--bg); color: var(--txt); overflow-x: hidden; min-height: 100vh; display: flex; flex-direction: column; }
+
+    body::before {
+      content: ''; position: fixed; inset: 0;
+      background-image: linear-gradient(rgba(0,240,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(0,240,255,.035) 1px, transparent 1px);
+      background-size: 52px 52px; pointer-events: none; z-index: 0;
+    }
+
+    .amb { position: fixed; border-radius: 50%; filter: blur(130px); pointer-events: none; z-index: 0; }
+    .a1 { width:500px; height:500px; background:rgba(0,240,255,.05); top:-120px; left:-80px; }
+    .a2 { width:400px; height:400px; background:rgba(77,159,255,.05); bottom:80px; right:-60px; }
+
+    nav {
+      position: sticky; top:0; z-index:200;
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 0 clamp(1.5rem,5vw,4rem); height: 68px;
+      background: rgba(7,11,18,.9); backdrop-filter: blur(22px);
+      border-bottom: 1px solid var(--bdr);
+    }
+    .nav-logo img { height: 38px; width: auto; display: block; filter: drop-shadow(0 0 8px rgba(0,240,255,.3)); }
+    .nav-links { display:flex; gap:1.5rem; list-style:none; align-items:center; }
+    .nav-links a { color:var(--dim); text-decoration:none; font-size:.8rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; transition:color .2s; }
+    .nav-links a:hover { color:var(--cyan); }
+    @media(max-width:560px){ .nav-links{gap:.9rem;} .nav-links a{font-size:.7rem;} }
+
+    main { flex: 1; }
+    .policy-wrap { position:relative; z-index:1; max-width:820px; margin:0 auto; padding:clamp(3.5rem,7vw,5.5rem) clamp(1.5rem,5vw,2rem); }
+    .ptag { display:inline-block; font-size:.68rem; letter-spacing:.22em; text-transform:uppercase; color:var(--blue); border:1px solid rgba(77,159,255,.35); border-radius:100px; padding:.3em 1em; margin-bottom:1rem; }
+    .policy-title { font-family:'Orbitron',monospace; font-size:clamp(1.6rem,4vw,2.4rem); font-weight:700; margin-bottom:.75rem; }
+    .policy-date { font-size:.8rem; color:var(--dim); letter-spacing:.06em; margin-bottom:2.5rem; padding-bottom:2rem; border-bottom:1px solid var(--bdr); }
+    .pintro { background:rgba(0,240,255,.04); border-left:3px solid var(--cyan); border-radius:0 9px 9px 0; padding:1.25rem 1.5rem; font-size:.93rem; color:var(--dim); line-height:1.78; margin-bottom:2.5rem; }
+    .pintro a { color:var(--cyan); }
+    .ps { margin-bottom:2.25rem; }
+    .ps h3 { font-family:'Orbitron',monospace; font-size:.88rem; font-weight:700; letter-spacing:.1em; color:var(--cyan); margin-bottom:1rem; display:flex; align-items:center; gap:.65rem; }
+    .ps h3::before { content:''; display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--cyan); box-shadow:0 0 8px var(--cyan); flex-shrink:0; }
+    .ps p, .ps li { font-size:.9rem; color:var(--dim); line-height:1.82; margin-bottom:.6rem; }
+    .ps strong { color:var(--txt); }
+    .ps ul { list-style:none; padding-left:1.1rem; }
+    .ps ul li::before { content:'→ '; color:var(--cyan); opacity:.6; }
+    .ps a { color:var(--cyan); }
+
+    footer { position:relative; z-index:1; border-top:1px solid var(--bdr); padding:2.5rem clamp(1.5rem,5vw,4rem); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1.5rem; }
+    .f-links { display:flex; gap:1.5rem; flex-wrap:wrap; }
+    .f-links a { font-size:.78rem; color:var(--dim); text-decoration:none; letter-spacing:.06em; transition:color .2s; }
+    .f-links a:hover { color:var(--cyan); }
+    .f-copy { font-size:.73rem; color:var(--dim); opacity:.5; letter-spacing:.05em; }
+  </style>
+</head>
+<body>
+  <div class="amb a1"></div>
+  <div class="amb a2"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo"><img src="https://i.imgur.com/w0Hdmv9.png" alt="NeonPaths" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">← Home</a></li>
+      <li><a href="index.html#privacy-policy">Privacy Policy</a></li>
+      <li><a href="index.html#support">Support</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="policy-wrap">
+      <span class="ptag">Legal · NeonPaths</span>
+      <h1 class="policy-title">Terms of Service</h1>
+      <p class="policy-date">Last Updated: December 31, 2026 · Juvian Studio · NeonPaths (Android &amp; iOS)</p>
+
+      <div class="pintro">
+        These Terms of Service ("Terms") govern your download, installation, and use of the <strong>NeonPaths</strong> mobile application ("App"), developed and published by <strong>Juvian Studio</strong> for <strong>Android (Google Play)</strong> and <strong>iOS (App Store)</strong>. By downloading or using NeonPaths, you agree to be bound by these Terms and our <a href="index.html#privacy-policy">Privacy Policy</a>.
+      </div>
+
+      <div class="ps">
+        <h3>1. License &amp; Permitted Use</h3>
+        <p>Juvian Studio grants you a limited, non-exclusive, non-transferable, revocable license to download, install, and use NeonPaths on a compatible mobile device solely for your personal, non-commercial entertainment.</p>
+        <ul>
+          <li>You may <strong>not</strong> copy, modify, distribute, sell, lease, or sublicense any part of the App.</li>
+          <li>You may <strong>not</strong> reverse engineer, decompile, disassemble, or attempt to extract the source code or game assets, except where expressly permitted by applicable law.</li>
+          <li>You may <strong>not</strong> interfere with, disrupt, or bypass advertisements or security features of the App.</li>
+        </ul>
+      </div>
+
+      <div class="ps">
+        <h3>2. Eligibility</h3>
+        <p>NeonPaths is not directed at children under the age of 13 (or the minimum age required in your country). If you are under 18, you confirm that you have permission from a parent or legal guardian to use the App.</p>
+      </div>
+
+      <div class="ps">
+        <h3>3. Free-to-Play &amp; Advertisements</h3>
+        <p>NeonPaths is currently offered free of charge and supported by third-party advertisements served via <strong>Google AdMob</strong>. There are currently no in-app purchases, subscriptions, or paid virtual items.</p>
+        <p>Juvian Studio does not control the content of third-party advertisements and is not responsible for external websites, products, or services promoted through them. Any interaction with third-party ads is governed by the respective advertiser's terms and privacy policies.</p>
+      </div>
+
+      <div class="ps">
+        <h3>4. Local Game Data &amp; Progress</h3>
+        <p>NeonPaths does not require an account and does not provide cloud saves. All game progress, completed levels, star ratings, streaks, and preferences are stored locally on your device. Juvian Studio cannot recover lost progress if you uninstall the App, clear app storage, reset your device, or switch to a new device.</p>
+      </div>
+
+      <div class="ps">
+        <h3>5. Intellectual Property</h3>
+        <p>All rights, title, and interest in and to NeonPaths — including the "NeonPaths" name and logo, artwork, visual design, source code, game modes (Classic, Zen, Challenge, Walls, Hide &amp; Seek, Daily Puzzle, and Survival Arcade), and audio/soundtracks — are the exclusive property of <strong>Juvian Studio</strong> and are protected by applicable copyright and intellectual property laws.</p>
+      </div>
+
+      <div class="ps">
+        <h3>6. Health &amp; Safety</h3>
+        <p>NeonPaths features glowing neon visuals and light effects. If you or anyone in your family has a history of epilepsy or photosensitive seizures, consult a physician before playing and stop immediately if you feel any discomfort. Please review our full <a href="index.html#disclaimer">Health &amp; Safety Warning</a>.</p>
+      </div>
+
+      <div class="ps">
+        <h3>7. Disclaimer of Warranties</h3>
+        <p>To the maximum extent permitted by applicable law, NeonPaths is provided on an <strong>"as-is"</strong> and <strong>"as-available"</strong> basis without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, or uninterrupted availability.</p>
+      </div>
+
+      <div class="ps">
+        <h3>8. Limitation of Liability &amp; Consumer Rights</h3>
+        <p>To the maximum extent permitted by applicable law, Juvian Studio shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, arising out of or related to your use of the App.</p>
+        <p><strong>Statutory Consumer Rights:</strong> Nothing in these Terms limits or excludes any mandatory consumer protection rights or warranties that cannot be lawfully excluded under the laws of your country of residence, including applicable laws in the European Economic Area (EEA) and the United Kingdom (UK).</p>
+      </div>
+
+      <div class="ps">
+        <h3>9. App Store &amp; Google Play Terms</h3>
+        <p>Your download and use of NeonPaths are also subject to the terms of service of the platform from which you downloaded the App (Google Play Terms of Service or Apple Media Services Terms and Conditions).</p>
+      </div>
+
+      <div class="ps">
+        <h3>10. Updates &amp; Changes to These Terms</h3>
+        <p>We may update, modify, or discontinue features of NeonPaths, and we may revise these Terms from time to time. Updated Terms will be posted on this page with a revised "Last Updated" date. Continued use of the App after changes take effect constitutes your acceptance of the updated Terms.</p>
+      </div>
+
+      <div class="ps">
+        <h3>11. Contact</h3>
+        <p>If you have any questions about these Terms of Service, please contact us:</p>
+        <p>📧 <a href="mailto:juvianstudio@gmail.com">juvianstudio@gmail.com</a> &nbsp;·&nbsp; <strong>Juvian Studio</strong></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span><img src="https://i.imgur.com/w0Hdmv9.png" alt="NeonPaths" style="height:32px;width:auto;filter:drop-shadow(0 0 6px rgba(0,240,255,.25));" /></span>
+    <div class="f-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#support">Support</a>
+      <a href="index.html#privacy-policy">Privacy Policy</a>
+      <a href="index.html#delete-data">Delete Data</a>
+      <a href="index.html#disclaimer">Disclaimer</a>
+      <a href="mailto:juvianstudio@gmail.com">Contact</a>
+    </div>
+    <span class="f-copy">© 2026 Juvian Studio. All rights reserved.</span>
+  </footer>
+</body>
+</html>
